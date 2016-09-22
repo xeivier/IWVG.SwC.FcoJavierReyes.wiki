@@ -11,4 +11,4 @@ En la actualidad, el proyecto consta de cuatro clases:
 
 #Navegación Wiki
 ##Funcionalidades
-- Enlace a funcionalidades del proyecto: `https://github.com/JaviKx2/IWVG.SwC.FcoJavierReyes/wiki/Features`
+- Enlace a funcionalidades del proyecto: [Features - Funcionalidades](https://github.com/JaviKx2/IWVG.SwC.FcoJavierReyes/wiki/Features)
